@@ -1,0 +1,27 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-card">
+        <h1>Age Calculator</h1>
+        <p>Enter your date of birth to calculate your exact age.</p>
+        
+        <div class="input-container">
+            <input type="date" id="dob">
+            <button id="calculateBtn">Calculate Age</button>
+        </div>
+
+        <div id="resultContainer" class="result hidden">
+            <p>You are <span id="years">0</span> years, <span id="months">0</span> months, and <span id="days">0</span> days old.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
